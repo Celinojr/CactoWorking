@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CactoWork - Soluções em Tecnologia</title>
+
+    <!-- Fonte Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <nav>
+            <h1 class="logo">CactoWork</h1>
+            <ul>
+                <li><a href="index.html#home">Início</a></li>
+                <li><a href="index.html#sobre">Empresa</a></li>
+                <li><a href="web.html">Desenvolvimento Web</a></li>
+                <li><a href="mobile.html">Apps Mobile</a></li>
+                <li><a href="cloud.html">Cloud & DevOps</a></li>
+                <li><a href="coworking.html">Coworking</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Transformando Negócios com Tecnologia</h2>
+            <p>Desenvolvemos soluções digitais inovadoras para empresas modernas.</p>
+            <button onclick="scrollContato()">Fale Conosco</button>
+        </div>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section id="sobre" class="sobre">
+        <h2>Sobre a CactoWork</h2>
+        <p>
+            Somos uma empresa especializada em desenvolvimento de sistemas web,
+            aplicativos e soluções corporativas. Atuamos há mais de 10 anos no mercado.
+        </p>
+    </section>
+
+    <!-- ===== SERVIÇOS ===== -->
+    <section id="servicos" class="servicos">
+        <h2>Nossos Serviços</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Desenvolvimento Web</h3>
+                <p>Sistemas personalizados e plataformas modernas.</p>
+            </div>
+
+            <div class="card">
+                <h3>Aplicativos Mobile</h3>
+                <p>Apps Android e iOS de alta performance.</p>
+            </div>
+
+            <div class="card">
+                <h3>Cloud & DevOps</h3>
+                <p>Infraestrutura escalável e segura na nuvem.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PORTFÓLIO ===== -->
+    <section id="portfolio" class="portfolio">
+        <h2>Projetos Recentes</h2>
+
+        <div class="projetos">
+            <div class="projeto">Sistema ERP Empresarial</div>
+            <div class="projeto">App de Delivery</div>
+            <div class="projeto">Plataforma E-learning</div>
+        </div>
+    </section>
+
+    <!-- =====COWORKING ===== -->
+
+    <section id="coworking" class="coworking">
+    <h2>Espaço Coworking</h2>
+    <p>Oferecemos ambientes modernos para profissionais e empresas que buscam flexibilidade, networking e produtividade.</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Estações de Trabalho</h3>
+            <p>Mesas individuais em ambiente colaborativo, ideal para freelancers e startups.</p>
+        </div>
+
+        <div class="card">
+            <h3>Salas Privativas</h3>
+            <p>Espaços reservados para equipes que precisam de privacidade e concentração.</p>
+        </div>
+
+        <div class="card">
+            <h3>Sala de Reuniões</h3>
+            <p>Salas equipadas para reuniões, apresentações e videoconferências.</p>
+        </div>
+    </div>
+
+
+    <button type="button" onclick="scrollContato()">Agende uma Visita</button>
+</section>
+
+
+    <!-- ===== CONTATO ===== -->
+    <section id="contato" class="contato">
+        <h2>Entre em Contato</h2>
+
+        <form id="formContato">
+            <input type="text" id="nome" placeholder="Seu Nome">
+            <input type="email" id="email" placeholder="Seu Email">
+            <textarea id="mensagem" placeholder="Sua Mensagem"></textarea>
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2026 CactoWork - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+ 
